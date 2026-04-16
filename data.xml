@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<topics>
+
+    <topic>
+        <name>Arrays</name>
+        <category>DSA</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Strings</name>
+        <category>DSA</category>
+        <status>In Progress</status>
+    </topic>
+
+    <topic>
+        <name>Linked List</name>
+        <category>DSA</category>
+        <status>Not Started</status>
+    </topic>
+
+    <topic>
+        <name>Stack</name>
+        <category>DSA</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Queue</name>
+        <category>DSA</category>
+        <status>In Progress</status>
+    </topic>
+
+    <topic>
+        <name>Trees</name>
+        <category>DSA</category>
+        <status>Not Started</status>
+    </topic>
+
+    <topic>
+        <name>Graphs</name>
+        <category>DSA</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Dynamic Programming</name>
+        <category>DSA</category>
+        <status>Not Started</status>
+    </topic>
+
+    <topic>
+        <name>Percentages</name>
+        <category>Aptitude</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Profit and Loss</name>
+        <category>Aptitude</category>
+        <status>In Progress</status>
+    </topic>
+
+    <topic>
+        <name>Probability</name>
+        <category>Aptitude</category>
+        <status>Not Started</status>
+    </topic>
+
+    <topic>
+        <name>Logical Reasoning</name>
+        <category>Aptitude</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Operating System</name>
+        <category>Core Subject</category>
+        <status>In Progress</status>
+    </topic>
+
+    <topic>
+        <name>DBMS</name>
+        <category>Core Subject</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Computer Networks</name>
+        <category>Core Subject</category>
+        <status>Not Started</status>
+    </topic>
+
+    <topic>
+        <name>OOPs</name>
+        <category>Core Subject</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Resume Building</name>
+        <category>Placement Preparation</category>
+        <status>In Progress</status>
+    </topic>
+
+    <topic>
+        <name>Mock Interview</name>
+        <category>Placement Preparation</category>
+        <status>Not Started</status>
+    </topic>
+
+    <topic>
+        <name>HR Questions</name>
+        <category>Placement Preparation</category>
+        <status>Done</status>
+    </topic>
+
+    <topic>
+        <name>Communication Skills</name>
+        <category>Placement Preparation</category>
+        <status>In Progress</status>
+    </topic>
+
+</topics>

@@ -1,0 +1,57 @@
+body {
+    font-family: Arial;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    text-align: center;
+}
+
+table {
+    margin: auto;
+    background: white;
+    color: black;
+    padding: 20px;
+    border-radius: 12px;
+}
+
+th, td {
+    padding: 10px 20px;
+}
+
+button {
+    background: #667eea;
+    color: white;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Progress Bar */
+.progress-bar {
+    width: 50%;
+    margin: auto;
+    background: #ddd;
+    border-radius: 10px;
+}
+
+.progress {
+    height: 20px;
+    background: limegreen;
+    border-radius: 10px;
+}
+
+/* Status Colors */
+.done {
+    color: green;
+    font-weight: bold;
+}
+
+.progress-status {
+    color: orange;
+    font-weight: bold;
+}
+
+.not-started {
+    color: red;
+    font-weight: bold;
+}
